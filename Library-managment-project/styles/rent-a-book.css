@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rye&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* max-width: 1100px; */
+     /* margin: auto; */
+    background-image: linear-gradient( rgb(248, 209, 165) 80%, rgb(250, 150, 35));  
+}
+#container{
+    max-width: 1100px;
+    margin: auto;
+    /* background-color: rgb(248, 209, 165);   */
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+ border-bottom: 1px solid  rgb(209, 151, 83) ;
+ font-family: "Inter", sans-serif;
+ position: sticky;
+ top: 0;
+ background-color: rgb(254, 216, 172);
+}
+#logo-link{
+    font-family: "Rye", serif;
+    font-size: 24px;
+}
+#logo-link:hover{
+    color: #2579F3;
+}
+
+#library-text{
+    font-size: 20px;
+    
+}
+#library-text:hover {
+    color: rgb(250, 150, 35);
+}
+#logo-img{
+    border-radius: 50%;
+    border: 1px solid;
+}
+
+#logo-link-style{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+#nav-links-btns{
+font-family: "Inter", sans-serif;
+}
+.cta-btn{
+padding: 10px 20px;
+background-color: #2579F3;
+color: white;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+border-style: none;
+}
+
+.cta-btn:hover{
+    background-color: #1c5bba; 
+    cursor: pointer;
+}
+
+.cta-btn-3{
+padding: 10px 20px;
+background-image: linear-gradient(to top right, rgba(78, 52, 46, 0.85) 80%, white);
+color: white;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+width: 200px;
+margin-left: 40px;
+}
+.cta-btn-2{
+padding: 10px 20px;
+background-image: linear-gradient(to top right, black 80%, white);
+color: white;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+}
+
+.cta-btn-2:hover{
+    cursor: pointer;
+}
+#rent-a-book-form{
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    background-color: rgb(244, 193, 135);
+    border: 1px solid rgb(212, 143, 64);
+    flex-direction: column;
+    gap: 15px;
+    font-family: "Inter", sans-serif;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    color: black;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    font-size: 30px;
+    max-width: 1000px;
+    background-image: url("../library/image-2/image_400x400.png" );
+    background-size: 600px;
+    background-position: right;
+    background-repeat: no-repeat;
+   margin: auto;
+}
+
+#rent-a-book-heading{
+    max-width: 550px;
+    margin: 40px auto auto auto;
+    text-align: center;
+    font-family: "Rye", serif;
+}
+#rent-a-book-desc{
+    margin-top: 8px;
+    margin-bottom: 16px;
+    font-family: "Inter", sans-serif;
+    color: black;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+    max-width: 700px;
+    text-align: center;
+    margin:  10px auto;
+
+}
+
+.books-card{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid rgb(209, 151, 83);
+    background-color: rgb(250, 182, 104);
+    border-radius: 10px;
+    width: 220px;              /* FIXED width */
+    min-height: 430px;         /* FIXED height */
+}
+    
+
+#books-card-name{
+    margin-top: 5px;
+    
+
+    font-family: "Inter", sans-serif;
+}
+    
+#books-card-desc{
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 10px;
+}
+
+#books-to-rent{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.books-card-image{ 
+    border-radius: 5px;
+ }
+
+ #books-to-rent-heading{
+    text-align: center;
+    font-family: "Rye", serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin-top: 20px;
+ }
+
+ #books-to-rent-desc{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    max-width: 600px;
+     margin: 0 auto 10px auto;
+ }
+.input-width{
+    border: none; 
+   border-bottom: 2px solid rgb(213, 141, 58);           
+   background-color: rgb(248, 193, 130);      
+   color: black;                 
+   font-size: 16px;
+   width: 250px;
+  padding: 5px 0;
+ }
+
+ .input-width:-webkit-autofill{
+    box-shadow: 0 0 0px 100px rgb(248,193,130) inset;
+    -webkit-text-fill-color: black;
+    
+ }
+
+ .option{
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 1px solid  rgb(212, 143, 64);
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+     background-color: rgb(244, 193, 135);
+ }
+
+ 
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 20px;
+    
+     
+    /* margin: 100px 40px 20px 30px; */
+    /* background-color: rgb(222, 136, 38); */
+    /* padding: 40px 50px; */
+}
+
+
+#footer-desc{
+  font-size: 20px;
+}
+
+li{
+   
+    font-size: 20px;
+    list-style: none;
+    padding-bottom: 10px;
+}
+li:hover{
+    text-decoration: underline;
+}

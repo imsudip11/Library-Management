@@ -1,0 +1,262 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rye&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border box;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#logo-link{
+    font-family: "Rye", serif;
+    font-size: 24px;
+}
+#logo-link:hover{
+    color: #2579F3;
+}
+
+body{
+           background-image: linear-gradient( rgb(248, 209, 165) 60%, rgb(250, 150, 35));
+
+}
+
+#container{
+    max-width: 1100px;
+    margin: auto;
+    /* background-color: rgb(248, 209, 165);   */
+}
+
+#logo-img{
+    border-radius: 50%;
+    border: 1px solid;
+}
+
+#logo-link-style{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#library-text{
+    font-size: 20px;
+    
+}
+#library-text:hover {
+    color: rgb(250, 150, 35);
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+ border-bottom: 1px solid  rgb(209, 151, 83) ;
+ font-family: "Inter", sans-serif;
+
+}
+
+#nav-links-btns{
+font-family: "Inter", sans-serif;
+}
+.cta-btn{
+padding: 10px 20px;
+background-color: #2579F3;
+color: white;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+border-style: none;
+}
+.cta-btn:hover{
+    background-color: #1c5bba; 
+    cursor: pointer;
+}
+.cta-btn-2{
+padding: 10px 20px;
+background-image: linear-gradient(to top right, black 80%, white);
+color: white;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+}
+.cta-btn-2:hover{
+    cursor: pointer;
+}
+.cta-btn-5{
+padding: 10px 20px;
+background-color: rgb(247, 246, 246);
+color: black;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+border-style: none;
+
+}
+.cta-btn-5:hover{
+    background-color: rgb(182, 181, 181); 
+    cursor: pointer;
+}
+.cta-btn-6{
+    
+padding: 10px 100px;
+background-color:  rgb(247, 165, 72);
+color: black;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+font-weight: 500;
+border-style: none;
+
+}
+.cta-btn-6:hover{
+    background-color: rgb(246, 156, 55); 
+    cursor: pointer;
+}
+
+#rent-a-book-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(244, 193, 135);
+    border: 1px solid rgb(212, 143, 64);
+    flex-direction: column;
+    gap: 15px;
+    font-family: "Inter", sans-serif;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    color: black;
+    font-weight: 400;
+    font-size: 30px;
+    max-width: 450px;
+    
+   margin: 60px auto;
+   
+}
+
+#rent-a-book-heading{
+    max-width: 550px;
+    margin: 60px auto auto auto;
+    text-align: center;
+    font-family: "Rye", serif;
+}
+#rent-a-book-desc{
+    margin-top: 8px;
+    margin-bottom: 16px;
+    font-family: "Inter", sans-serif;
+    color: black;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+    max-width: 700px;
+    text-align: center;
+    margin: auto
+
+}
+#books-to-rent-heading{
+    text-align: center;
+    font-family: "Rye", serif;
+    font-size: 36px;
+   
+    font-weight: 500;
+ }
+
+ #books-to-rent-desc{
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    max-width: 600px;
+     margin: 0 auto 10px auto;
+ }
+ .input-width{
+    border: none; 
+   
+   border-bottom: 2px solid rgb(212, 143, 64);           
+   background-color: rgb(244, 193, 135)!important;      
+   color: rgb(244, 193, 135);                 
+   font-size: 16px;
+   width: 250px;
+  padding: 5px 0;
+  
+ }
+
+  .input-width:-webkit-autofill{
+    box-shadow: 0 0 0px 100px rgb(248,193,130) inset;
+    -webkit-text-fill-color: black;
+    
+ }
+label{
+    font-size: 23px;
+    font-weight: 500;
+ }
+ #label-forgot-password{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(162, 88, 2);
+    cursor: pointer;
+ }
+
+ span{
+    padding: 7px 15px;
+background-color: rgb(247, 246, 246);
+color: black;
+border-radius: 8px;
+border-right: none;
+font-size: 16px;
+/* font-weight: 500; */
+border-style: none;
+ 
+ }
+
+ #google-color{
+  background: linear-gradient(
+    90deg,
+    #2c78f1,
+    #f03726,
+    #dca605,
+    #2ea44d
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+#social-media-icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+}
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin: 150px 40px 20px 30px;
+    /* background-color: rgb(222, 136, 38); */
+    padding: 40px 50px;
+}
+#footer-desc{
+  font-size: 20px;
+}
+
+li{
+   
+    font-size: 20px;
+    list-style: none;
+    padding-bottom: 10px;
+}
+li:hover{
+    text-decoration: underline;
+}
+
+.main-a{
+    text-decoration: none;
+}
